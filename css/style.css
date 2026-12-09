@@ -1,0 +1,370 @@
+/* Theme colours inspired by Mohenjo-daro mudbrick & Indus earth:
+   1. Terracotta Clay: #9e472a
+   2. Indus Ochre: #c88a3b
+   3. Deep Brick Umber: #4a2518
+*/
+
+/* 1. Reset using universal selector */
+* {
+  box-sizing: border-box; /* px unit */
+}
+
+/* 2. Body typography & background (HEX + rgba) */
+body {
+  font-family: "Trebuchet MS", Verdana, sans-serif;
+  font-size: 1rem; /* rem unit relative to root */
+  line-height: 1.6;
+  background-color: #faf5ee;
+  color: #2b1a12;
+  margin: 0;
+}
+
+/* 3. Grouped heading selector + separate sizes + letter-spacing */
+h1, h2, h3 {
+  font-family: Georgia, "Times New Roman", serif;
+  color: #4a2518;
+  margin-top: 0;
+}
+
+h1 {
+  font-size: 2rem;
+  letter-spacing: 0.04em; /* em unit */
+}
+
+h2 {
+  font-size: 1.45rem;
+  border-bottom: 2px solid #c88a3b;
+  padding-bottom: 6px;
+}
+
+h3 {
+  font-size: 1.15rem;
+}
+
+/* Header & Navigation */
+.site-header {
+  background-color: #4a2518;
+  color: #fff8f0;
+  padding: 14px 20px;
+}
+
+.header-inner {
+  max-width: 1040px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.brand-name {
+  font-family: Georgia, serif;
+  font-size: 1.3rem;
+  font-weight: bold;
+  margin: 0;
+}
+
+.nav-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  gap: 18px;
+}
+
+/* 6. Descendant selector for menu links */
+header nav a {
+  color: #ffe8c8;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* 7. Pseudo-class for link hover */
+a:hover {
+  color: #9e472a;
+  text-decoration: underline;
+}
+
+header nav a:hover {
+  color: #ffffff;
+}
+
+/* 10. Flex container layout with gap, main wider than aside, centred */
+.page-wrapper {
+  max-width: 1040px;
+  margin: 24px auto; /* auto centres container horizontally */
+  padding: 0 16px;
+  display: flex;
+  gap: 24px;
+  align-items: flex-start;
+}
+
+.main-content {
+  flex: 1;
+  min-width: 0;
+  width: 70%; /* % unit */
+}
+
+.sidebar {
+  width: 28%;
+  background-color: rgb(243, 231, 214); /* rgb() colour */
+  border: 1px solid #d5b895;
+  border-radius: 8px;
+  padding: 16px;
+}
+
+/* 6. Descendant selector for Quick Facts dt */
+aside dt {
+  font-weight: bold;
+  color: #9e472a;
+  margin-top: 10px;
+}
+
+aside dd {
+  margin-left: 0;
+}
+
+/* Hero & 13. Responsive images (max-width: 100% + one rounded image) */
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+.hero-figure {
+  margin: 0 0 24px 0;
+  background-color: #ffffff;
+  padding: 10px;
+  border: 1px solid #dec7ab;
+  border-radius: 8px;
+}
+
+/* 4. ID selector */
+#page-title {
+  color: #9e472a;
+  margin-bottom: 14px;
+}
+
+.hero-figure img {
+  border-radius: 12px; /* Rounded corners on hero image */
+}
+
+figcaption {
+  font-size: 0.9rem;
+  color: #5c4336;
+  margin-top: 8px;
+}
+
+section {
+  margin-bottom: 24px;
+}
+
+/* 5. .card class with padding, border, border-radius, margin, box-shadow */
+.card {
+  background-color: #ffffff;
+  padding: 16px;
+  border: 1px solid #dec7ab;
+  border-radius: 8px;
+  margin: 16px 0;
+  box-shadow: 0 4px 10px rgba(74, 37, 24, 0.12); /* rgba() shadow */
+}
+
+.table-icon {
+  display: inline-block;
+  width: 18px;
+  vertical-align: middle;
+  margin-right: 6px;
+}
+
+/* 8. Table design */
+.info-table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #ffffff;
+  margin-top: 10px;
+}
+
+.info-table caption {
+  font-weight: bold;
+  color: #4a2518;
+  text-align: left;
+  margin-bottom: 8px;
+}
+
+.info-table th,
+.info-table td {
+  border: 1px solid #cbb091;
+  padding: 10px;
+  text-align: left;
+}
+
+.info-table thead th {
+  background-color: #9e472a;
+  color: #ffffff;
+}
+
+/* 7. Striped table rows with :nth-child(even) */
+tbody tr:nth-child(even) {
+  background-color: rgba(200, 138, 59, 0.14);
+}
+
+tfoot td {
+  font-weight: bold;
+  background-color: #f3e7d6;
+}
+
+/* 9. Form design */
+.planner-form fieldset {
+  border: 1px solid #cbb091;
+  border-radius: 8px;
+  padding: 16px;
+  margin-bottom: 18px;
+  background-color: #ffffff;
+}
+
+.planner-form legend {
+  font-weight: bold;
+  color: #9e472a;
+  padding: 0 8px;
+}
+
+.form-group {
+  margin-bottom: 14px;
+}
+
+.planner-form label,
+.group-label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 6px;
+}
+
+.planner-form .inline-option {
+  display: inline-block;
+  font-weight: normal;
+  margin-right: 14px;
+}
+
+.planner-form input[type="text"],
+.planner-form input[type="email"],
+.planner-form input[type="tel"],
+.planner-form input[type="number"],
+.planner-form input[type="date"],
+.planner-form input[type="time"],
+.planner-form select,
+.planner-form textarea {
+  width: 100%;
+  max-width: 420px;
+  padding: 8px 10px;
+  border: 1px solid #a8896c;
+  border-radius: 6px;
+  font-family: inherit;
+  font-size: 1rem;
+}
+
+.planner-form input[type="radio"],
+.planner-form input[type="checkbox"],
+.planner-form input[type="range"] {
+  width: auto;
+  max-width: none;
+}
+
+/* 7. Focus state on inputs */
+input:focus,
+select:focus,
+textarea:focus {
+  outline: none;
+  border-color: #9e472a;
+  box-shadow: 0 0 0 3px rgba(158, 71, 42, 0.2);
+}
+
+.form-actions {
+  display: flex;
+  gap: 12px;
+}
+
+.form-actions button {
+  background-color: #9e472a;
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  padding: 10px 18px;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.form-actions button[type="reset"] {
+  background-color: #6f5a4e;
+}
+
+.form-actions button:hover {
+  background-color: #4a2518;
+}
+
+.back-to-top {
+  margin-top: 20px;
+}
+
+/* Footer */
+.site-footer {
+  background-color: #4a2518;
+  color: #fff8f0;
+  padding: 20px 16px;
+  text-align: center;
+  margin-top: 32px;
+}
+
+.site-footer a {
+  color: #ffe8c8;
+}
+
+.site-footer address {
+  font-style: normal;
+  margin-bottom: 6px;
+}
+
+.site-footer p {
+  margin: 4px 0;
+  font-size: 0.9rem;
+}
+
+/* 14. Responsive layout for screens up to 700px wide */
+@media (max-width: 700px) {
+  .page-wrapper {
+    flex-direction: column;
+  }
+
+  .main-content,
+  .sidebar {
+    width: 100%;
+  }
+
+  .header-inner {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .nav-list {
+    flex-direction: column;
+    gap: 8px;
+  }
+}
+
+/* 15. Specificity proof at bottom of file */
+p.specificity-demo {
+  color: green;
+}
+
+.specificity-demo {
+  color: blue;
+}
+
+#specificity-test {
+  color: #9e472a;
+}
+
+/* Winner comment: #specificity-test wins because an ID selector (#specificity-test)
+   has higher CSS specificity (1, 0, 0) than a class selector (.specificity-demo, 0, 1, 0)
+   or a type/class combination (p.specificity-demo, 0, 1, 1? Wait: p = 0,0,1 + .specificity-demo = 0,1,0 -> 0,1,1;
+   #specificity-test has 1 ID = 1,0,0, which beats both). */
